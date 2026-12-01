@@ -155,6 +155,7 @@ static const char ADMIN_PAGE[] PROGMEM = R"HTML(
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101113"><title>OpenTag Gateway</title>
+<link rel="icon" href="https://opentag.cz/assets/img/fav/favicon.ico">
 <style>
 :root{color-scheme:dark;--bg:#101113;--panel:#16171b;--line:#2c2d33;--text:#f2f5fa;--muted:#aab4c3;--accent:#f04755;--ok:#52d39a}
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:24px 16px;display:grid;place-items:center}
@@ -192,6 +193,7 @@ static const char UPDATE_PAGE[] PROGMEM = R"HTML(
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101113"><title>Firmware Update</title>
+<link rel="icon" href="https://opentag.cz/assets/img/fav/favicon.ico">
 <style>
 :root{color-scheme:dark;--bg:#101113;--panel:#16171b;--line:#2c2d33;--text:#f2f5fa;--muted:#aab4c3;--accent:#f04755;--ok:#52d39a}
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:24px 16px;display:grid;place-items:center}
