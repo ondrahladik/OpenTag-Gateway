@@ -48,6 +48,8 @@ Connect 5V/VBUS between the boards so that one powered board supplies 5 V to the
 
 UART uses **115200 baud, 8N1**. The boards must share a ground and use compatible 3.3 V logic levels. Do not connect 5 V to the UART pins.
 
+![OpenTag Gateway](gateway.png)
+
 ## Building and uploading
 
 Use the Arduino IDE and the ESP32 board package from Espressif Systems. Open and build each part separately in the Arduino IDE:
