@@ -146,9 +146,11 @@ bool jsonRequest(const char* method, const String& path, const String& token, co
     return false;
   }
   if (response) {
-    const DeserializationError parseError = deserializeJson(*response, http.getStream());
+    const String responseBody = http.getString();
+    const DeserializationError parseError = deserializeJson(*response, responseBody);
     if (parseError || !response->is<JsonObject>()) {
-      error = "API returned invalid JSON.";
+      error = String("API returned invalid JSON: ") +
+              (parseError ? parseError.c_str() : "response is not a JSON object") + ".";
       http.end();
       return false;
     }
