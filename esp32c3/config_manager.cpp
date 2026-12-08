@@ -38,7 +38,7 @@ bool hashUpdatePassword(const String& password, const uint8_t* salt, uint8_t* ha
 void configurationBegin() {
   configMutex = xSemaphoreCreateMutex();
   Preferences preferences;
-  if (!preferences.begin(PREFERENCES_NAMESPACE, true)) return;
+  if (!preferences.begin(PREFERENCES_NAMESPACE, false)) return;
   apiToken = preferences.getString(API_TOKEN_KEY, "");
   if (preferences.getBytesLength(UPDATE_PASSWORD_KEY) == UPDATE_PASSWORD_RECORD_SIZE &&
       preferences.getBytes(UPDATE_PASSWORD_KEY, updatePasswordRecord,
